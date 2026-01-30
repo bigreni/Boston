@@ -1,0 +1,46 @@
+{
+  "devDependencies": {
+    "cordova-android": "^14.0.1",
+    "cordova-ios": "^7.1.1",
+    "cordova-plugin-apprate": "^1.8.0",
+    "cordova-plugin-device": "^3.0.0",
+    "cordova-plugin-dialogs": "^2.0.2",
+    "cordova-plugin-geolocation": "^5.0.0",
+    "cordova-plugin-idfa": "^3.0.0",
+    "cordova-plugin-inappbrowser": "^6.0.0",
+    "cordova-plugin-nativestorage": "^2.3.2",
+    "cordova-plugin-purchase": "^13.12.1",
+    "cordova-plugin-wkwebview-file-xhr": "^3.1.1",
+    "cordova-support-android-plugin": "~2.0.4"
+  },
+  "cordova": {
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "plugins": {
+      "cordova-plugin-dialogs": {},
+      "cordova-plugin-geolocation": {
+        "GPS_REQUIRED": "true"
+      },
+      "cordova-plugin-apprate": {
+        "PLAY_REVIEW_VERSION": "2.+"
+      },
+      "cordova-plugin-device": {},
+      "cordova-plugin-idfa": {
+        "ANDROID_PLAY_ADID_VERSION": "17.0.+"
+      },
+      "cordova-plugin-inappbrowser": {},
+      "cordova-plugin-purchase": {},
+      "cordova-plugin-wkwebview-file-xhr": {},
+      "admob-plus-cordova": {
+        "APP_ID_ANDROID": "ca-app-pub-9249695405712287~6122304497",
+        "APP_ID_IOS": "ca-app-pub-9249695405712287~1336482293",
+        "PLAY_SERVICES_VERSION": "23.2.0"
+      }
+    }
+  },
+  "dependencies": {
+    "admob-plus-cordova": "2.0.0-alpha.19"
+  }
+}

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MBTA Bus Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>MBTA Bus Tracker</h1>
+    </header>
+
+    <section class="panel controls">
+      <div class="control-column">
+        <div>
+          <label for="routeSelect">Route</label>
+          <select id="routeSelect">
+            <option value="">Loading routes...</option>
+          </select>
+        </div>
+        <div>
+          <label for="directionSelect">Direction</label>
+          <select id="directionSelect" disabled>
+            <option value="">Select a route first</option>
+          </select>
+        </div>
+        <div>
+          <label for="stopSelect">Stop</label>
+          <select id="stopSelect" disabled>
+            <option value="">Select a direction first</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel action-panel">
+      <button id="addFavoriteBtn" class="primary-btn hidden" type="button">Add to Favorites</button>
+      <div id="favoriteMessage" class="message hidden" role="status" aria-live="polite"></div>
+    </section>
+
+    <section class="panel">
+      <table>
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Destination</th>
+            <th>ETA</th>
+            <th>Minutes</th>
+          </tr>
+        </thead>
+        <tbody id="arrivalBody">
+          <tr>
+            <td colspan="4" class="empty">Pick a stop to see arrivals.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <footer class="footer-nav">
+    <a href="index.html" class="footer-item">
+      <span class="footer-icon" aria-hidden="true">⏱</span>
+      <span>Arrivals</span>
+    </a>
+    <a href="Favorites.html" class="footer-item">
+      <span class="footer-icon" aria-hidden="true">★</span>
+      <span>Favorites</span>
+    </a>
+  </footer>
+
+  <script src="cordova.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

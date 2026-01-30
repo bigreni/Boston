@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MBTA Favorites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Favorites</h1>
+    </header>
+
+    <section class="panel">
+      <div id="favoritesList" class="favorites-list"></div>
+      <div id="favoritesEmpty" class="empty hidden">No favorites yet.</div>
+    </section>
+
+    <section class="panel">
+      <table>
+        <thead>
+          <tr>
+            <th>Route</th>
+            <th>Destination</th>
+            <th>ETA</th>
+            <th>Minutes</th>
+          </tr>
+        </thead>
+        <tbody id="arrivalBody">
+          <tr>
+            <td colspan="4" class="empty">Choose a favorite to see arrivals.</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+
+  <footer class="footer-nav">
+    <a href="index.html" class="footer-item">
+      <span class="footer-icon" aria-hidden="true">⏱</span>
+      <span>Arrivals</span>
+    </a>
+    <a href="Favorites.html" class="footer-item">
+      <span class="footer-icon" aria-hidden="true">★</span>
+      <span>Favorites</span>
+    </a>
+  </footer>
+
+  <script src="cordova.js"></script>
+  <script src="js/favorites.js"></script>
+</body>
+</html>
